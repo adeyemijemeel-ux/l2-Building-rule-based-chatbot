@@ -8,6 +8,10 @@ destinations = {
     "mountains":["Mount Everest", "K2", "Kangchenjunga"]
 
 }
+cars =[
+    "which car brand is the best? Tesla",
+    "why do cars have airbags? Because they want to be safe!"
+]
 
 jokes =[
     "what do we call a bee in america? A USB",
